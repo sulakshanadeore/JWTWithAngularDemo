@@ -1,0 +1,6 @@
+@JWTWithAngular_HostAddress = http://localhost:5279
+
+GET {{JWTWithAngular_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
